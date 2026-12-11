@@ -140,5 +140,5 @@ renderQuiz()
 
 
 function startQuiz(){
-    window.open("http://127.0.0.1:5500/quiz.html")
+    window.open("quiz.html")
 }
